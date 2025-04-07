@@ -6,7 +6,7 @@ Welcome to the NEXT-SCNUThesis wiki!
 
 ## 下载
 
-从 [Release](https://github.com/FaterYU/NEXT-SCNUThesis/releases/tag/v0.1) 下载 `.zip` 压缩包
+从 [Release](https://github.com/FaterYU/NEXT-SCNUThesis/releases/tag/v0.2) 下载 `.zip` 压缩包
 
 ## (remote) 上传至 `Overleaf`
 
