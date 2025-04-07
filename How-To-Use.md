@@ -17,6 +17,7 @@ Welcome to the NEXT-SCNUThesis wiki!
 
 - 快速浏览 [example.tex](https://github.com/FaterYU/NEXT-SCNUThesis/blob/main/example.tex) 了解常见用法
 - 从 [main.tex](https://github.com/FaterYU/NEXT-SCNUThesis/blob/main/main.tex) 开始你的工作
+- 推荐使用 `LuaLaTeX` 进行编译
 
 ## (local) 本地编译
 
