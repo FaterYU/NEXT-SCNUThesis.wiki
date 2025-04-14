@@ -1,19 +1,28 @@
 Welcome to the NEXT-SCNUThesis wiki!
 
-- 推荐使用 `Overleaf` 
+- 推荐使用 `Overleaf` ，编译器选 `LuaLaTex`
 - 推荐使用 `\include{}` 引入章节
 - 推荐使用 `zotero + better bibtex` 导出 `.bib`
 
-## 下载
+## Overleaf
 
-从 [Release](https://github.com/FaterYU/NEXT-SCNUThesis/releases/tag/v0.4) 下载 `.zip` 压缩包
+### 从在线模板复制（Recommend）
 
-## (remote) 上传至 `Overleaf`
+在线模板：[Overleaf Template | NEXT-SCNUThesis](https://www.overleaf.com/read/cztdbznzmfwm#891a33)
+
+|Copy|Edit|
+|-|-|
+|![image](https://github.com/user-attachments/assets/d4b22f49-25be-45cf-9106-f435bd99e9d7)|![image](https://github.com/user-attachments/assets/fda2f90f-9dbb-4b32-a50c-e94ab783ce76)|
+
+### 从压缩包导入
+
+从 [Release](https://github.com/FaterYU/NEXT-SCNUThesis/releases/latest) 下载 `.zip` 压缩包，上传至 `Overleaf`
 
 |Upload|Edit|
 |-|-|
 |![upload](https://github.com/user-attachments/assets/607581fa-bd6a-41a8-a431-8941ca117782)|![image](https://github.com/user-attachments/assets/fda2f90f-9dbb-4b32-a50c-e94ab783ce76)|
 
+### 开始你的工作之前
 
 - 快速浏览 [example.tex](https://github.com/FaterYU/NEXT-SCNUThesis/blob/main/example.tex) 了解常见用法
 - 从 [main.tex](https://github.com/FaterYU/NEXT-SCNUThesis/blob/main/main.tex) 开始你的工作
@@ -28,7 +37,7 @@ TBD
 > 耗时约 5 ~ 10 分钟
 
 1. 复制文件，包括：图片（`.eps`/`.png`/`.jpg`/`.pdf`）、章节tex文件（如 `introduction.tex` , `conclusion.tex` ）、参考文献（`.bib`），建议确保文件相对结构一致以减少后续重复劳动
-2. 引入额外宏包 `\usepackage{}`
+2. 引入额外宏包 `\usepackage{}`，一般不需要
 3. 完成基本信息：论文题目 `\title{}`，姓名 `\author{}`，学号 `\studentid{}`，专业班级 `\majorclass{}`，指导老师 `\supervisor{}`，日期 `\date{}`
 4. 完成英文关键词 `\keywordsen{}` 和中文关键词 `\keywordszh{}`，中英文关键词相对应，英文使用 `;` 分隔，中文使用 `,` 分隔，末尾无符号
 5. 完成英文摘要 `\begin{abstracten}` `\end{abstracten}`和中文摘要 `\begin{abstractzh}` `\end{abstractzh}`
@@ -66,4 +75,18 @@ bmeps -c .\image.png .\image.eps
 
 ## 常见问题
 
-TBD
+### Q1: 公式没有编号
+
+使用 `equation` 而非 `\[\]`
+
+```tex
+\begin{equation}
+...
+\end{equation}
+```
+
+### Q2: Overleaf 编译超时
+
+> In #2
+
+可以分段编译，先把后面章节的 `\include` 注释掉，再逐个段落取消注释并重新编译，最后就能编译全文了
