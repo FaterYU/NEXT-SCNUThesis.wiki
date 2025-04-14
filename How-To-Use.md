@@ -87,6 +87,6 @@ bmeps -c .\image.png .\image.eps
 
 ### Q2: Overleaf 编译超时
 
-> In #2
+> [ISSUE #2](https://github.com/FaterYU/NEXT-SCNUThesis/issues/2)
 
 可以分段编译，先把后面章节的 `\include` 注释掉，再逐个段落取消注释并重新编译，最后就能编译全文了
